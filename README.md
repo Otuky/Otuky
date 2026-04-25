@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I’m Otuekong 👋
 
-<!--
-**Otuky/Otuky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Engineer with 3+ years of experience in SaaS testing.
 
-Here are some ideas to get you started:
+🔍 Focus:
+- Manual Testing
+- API Testing (Postman)
+- Regression Testing
+- Automation (Selenium)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently:
+- Building automation skills
+- Testing real-world SaaS products
+- Open to EU relocation opportunities
+
+📂 Portfolio:
+👉 https://github.com/Otuky/qa-portfolio
